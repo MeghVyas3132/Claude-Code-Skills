@@ -1,0 +1,10 @@
+# OS / editor junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Never track dependency or build artifacts if any skill ships them
+node_modules/
+.venv/
+__pycache__/
+*.pyc
